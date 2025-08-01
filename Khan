@@ -1,0 +1,25 @@
+{                                                         "outbounds": [
+    {                                                         "type": "wireguard",
+      "tag": "Tel=@kolandjs Warp-IR1",
+      "local_address": [
+        "172.16.0.2/32",                                        "2606:4700:110:8b0f:4069:db9c:d6cf:d0d8/128"
+      ],                                                      "private_key": "jCM4WrLXo00ze2ujKB4Pr+JWUaNGrMHNJP+Qwop1D9M=",
+      "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+      "server": "14:43",                                      "server_port": 08,
+      "reserved": [189, 95, 253***{],                         "mtu": 1280,                                            "fake_packets": "1-3",                                  "fake_packets_size": "10-30",                           "fake_packets_delay": "10-30",                          "fake_packets_mode": "m4"
+    },
+    {
+      "type": "wireguard",
+      "tag": "Tel=@kolandjs Warp-Main1",                      "detour": "Tel=@kolandjs Warp-IR1",
+      "local_address": [
+        "172.16.0.2/32",                                        "2606:4700:110:8b0f:4069:db9c:d6cf:d0d8/128"
+      ],                                                      "private_key": "wILbJCRm9P01cJoXeeqWZsNnmMciVGo7023BbGSCtko=",
+      "server": "14:43",
+      "server_port": 15,
+      "peer_public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
+      "reserved": [136, 108, 102],
+      "mtu": 1330,
+      "fake_packets_mode": "m4"
+    }
+  ]
+}
